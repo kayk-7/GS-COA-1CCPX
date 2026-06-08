@@ -15,4 +15,4 @@ link tinkercad: https://www.tinkercad.com/things/2xL0OISpAuU-gscoa?sharecode=und
 link do video no  youtube: https://youtu.be/OJ8U5m1AJQA
 
 
-link do  repositorio: 
+link do  repositorio: https://github.com/kayk-7/GS-COA-1CCPX.git
